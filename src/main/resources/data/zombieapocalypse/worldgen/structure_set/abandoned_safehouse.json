@@ -1,0 +1,9 @@
+{
+  "structures": ["zombieapocalypse:abandoned_safehouse"],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 11882299,
+    "spacing": 24,
+    "separation": 12
+  }
+}

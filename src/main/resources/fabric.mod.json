@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "zombieapocalypse",
+  "version": "1.0.0",
+  "name": "Zombie Apocalypse",
+  "description": "Zombie apocalypse survival: custom safehouse structures, supply caches and healing gear. Pairs well with TacZ and Vic's Point Blank installed alongside.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdev.zombieapocalypse.ZombieApocalypse"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1"
+  }
+}
